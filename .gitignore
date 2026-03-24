@@ -34,27 +34,8 @@ __pycache__/
 dist/
 python/bundled
 python/sentencepiece
-python/test/botchan*
-python/test/m_*.model
-python/test/m_*.vocab
-python/test/sp_*.pickle
 
-# Models and temporary files
-m.model
-m.vocab
-*.log
-*.swp
-*.swo
-.DS_Store
-test_tmp
-lite/build/
-*.spm.fb
-spm_lite
-spm_to_fb
-
-# Bazel outputs
-bazel-*
-
-# Documentation build outputs
-/_docs_build/
-/site/
+build_ios
+build_macos
+build_iphonesimulator
+libsentencepiece.xcframework
