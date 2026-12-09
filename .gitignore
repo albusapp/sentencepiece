@@ -40,3 +40,4 @@ build_macos
 build_iphonesimulator
 libsentencepiece.xcframework
 libsentencepiece_lite.xcframework
+build_android
